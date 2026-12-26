@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070b10">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>D M Dhamith Gunawardhana | Data Engineering Portfolio</title>
+<meta name="description" content="Data engineering projects by D M Dhamith Gunawardhana, a Data Science student at NIBM, Sri Lanka. Explore Airflow pipelines, data warehouses, machine learning and AI.">
+<link rel="icon" href="assets/dg.svg" type="image/svg+xml">
+<link rel="preload" href="assets/manrope.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script><script src="flow.js" defer></script>
+</head>
+<body id="top">
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></symbol>
+<symbol id="git" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .8A11.5 11.5 0 0 0 8.36 23.2c.58.1.79-.25.79-.55v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.75 2.69 1.24 3.35.95.1-.74.4-1.24.73-1.53-2.55-.3-5.23-1.28-5.23-5.69 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.12-3.04 0 0 .96-.31 3.16 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.8 1.18 1.83 1.18 3.08 0 4.42-2.69 5.39-5.25 5.68.42.36.78 1.05.78 2.12v3.2c0 .3.21.66.8.55A11.5 11.5 0 0 0 12 .8Z"/></symbol>
+<symbol id="in" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3 1.5h18q1.5 0 1.5 1.5v18q0 1.5-1.5 1.5H3q-1.5 0-1.5-1.5V3Q1.5 1.5 3 1.5ZM5 9v10.4h3.2V9ZM4.8 5.8a1.83 1.83 0 1 0 3.66 0 1.83 1.83 0 1 0-3.66 0ZM10.4 9v10.4h3.2V14c0-2.9 3.4-3.2 3.4 0v5.4h3.2v-6.1c0-5.1-4.6-5.5-6.6-2.9V9Z"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+<a class="brand" href="#top" aria-label="Dhamith Gunawardhana home"><img src="assets/dg.svg" width="49" height="34" alt="">Dhamith<span>.</span></a>
+<nav id="navigation" aria-label="Main"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a></nav>
+<a class="contact-btn" href="#contact">Get in touch <svg><use href="#out"/></svg></a>
+<button id="menu" aria-expanded="false" aria-controls="navigation" aria-label="Toggle navigation" hidden><svg viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></svg></button>
+</div></header>
+<main id="main">
+<section class="hero wrap" aria-labelledby="title">
+<div class="intro">
+<div class="available"><span></span>Open to Data Engineering internships</div>
+<h1 id="title">Engineering Data.<br> <em>Building Intelligence.</em></h1>
+<p>I’m <strong>D M Dhamith Gunawardhana</strong>, a Data Science student at NIBM, Sri Lanka. I build data pipelines and explore machine learning and AI through hands-on projects.</p>
+<div class="actions"><a class="btn" href="#projects">View projects <svg><use href="#down"/></svg></a>
+<a class="social" aria-label="GitHub profile" href="https://github.com/dhamith99"><svg><use href="#git"/></svg></a>
+<a class="social" aria-label="LinkedIn profile" href="https://www.linkedin.com/in/d-m-dhamith-gunawardhana-252959241/"><svg><use href="#in"/></svg></a></div>
+</div>
+<div class="visual" hidden>
+<div class="grid"></div><canvas width="660" height="620" aria-hidden="true"></canvas>
+<div class="stage-controls" role="group" aria-label="Explore pipeline stages">
+<button data-step="0">Ingest</button><button data-step="1">Transform</button><button data-step="2">Serve</button>
+</div>
+<div id="tip" role="status"></div>
+<button id="pause" aria-label="Pause animation"><svg viewBox="0 0 24 24"><path d="M8 6v12M16 6v12"/></svg></button>
+</div>
+</section>
+<section id="about" class="split wrap section">
+<div><div class="kicker">01 / Profile</div><h2>About me<span>.</span></h2></div>
+<div class="bio"><p>I’m pursuing a Higher National Diploma in Data Science at NIBM in Sri Lanka. I’m looking for a Data Engineering internship where I can work on reliable pipelines and data quality.</p>
+<p>Alongside my studies, I work as a Marketing Team Leader at Malith Kodagoda English Academy. Seeing the same student appear in several registration sheets led me to build a tool that turns those entries into one clean list per batch.</p></div>
+</section>
+<section class="wrap section" id="projects">
+<div class="kicker">02 / Projects</div><h2>Selected work<span>.</span></h2>
+<div class="filters" role="group" aria-label="Filter projects" hidden>
+<button aria-pressed="true" data-filter="all">All projects</button><button aria-pressed="false" data-filter="de">Data Engineering</button><button aria-pressed="false" data-filter="ml">Machine Learning &amp; AI</button><button aria-pressed="false" data-filter="bi">Analytics &amp; BI</button>
+</div>
+<div class="sr" role="status" id="results"></div>
+<div class="cards">
+<article data-type="de">
+<div class="card-head"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 12h7v7H4zM21 3h7v7h-7zM21 21h7v7h-7zM11 15.5h5M21 6.5h-5v18h5"/></svg>
+<a href="https://github.com/dhamith99/nyc-taxi-lab04" aria-label="NYC Taxi Pipeline on GitHub"><svg><use href="#git"/></svg></a></div>
+<div class="category">Data Engineering</div>
+<h3>NYC Taxi Pipeline</h3><p>An incremental pipeline that handles corrected trip files without double-counting fares.</p><ul><li>Python</li><li>PostgreSQL</li><li>dbt</li><li>Airflow</li></ul>
+<div class="card-foot"><small>Completed labs</small><button class="open" aria-label="View NYC Taxi Pipeline details" aria-haspopup="dialog" hidden>Details <svg><use href="#out"/></svg></button></div>
+<div class="story"><h4>My contribution</h4><p>Across three NIBM labs, I built trip and location models, added checksum-based loading and transactional updates, then connected four Airflow tasks. I also tested change tracking with inserts, updates and deletes.</p>
+<h4>What I found</h4><p>I simulated a failure after deleting the old January records. The transaction rolled back, leaving seven trips and $130 in fares intact. After the correction, the raw table, trip model and daily report agreed.</p><div class="replay"><h4>Replay the lab results</h4><p>Synthetic trip records · January to March</p>
+<div class="steps" role="group" aria-label="Choose a recorded lab result"><button aria-pressed="true">Initial load</button><button aria-pressed="false">Failure</button><button aria-pressed="false">Retry</button><button aria-pressed="false">Rerun</button></div>
+<output>7 trips · $130.00 in fares. Three months loaded.</output></div>
+<div class="links"><a href="https://github.com/dhamith99/nyc-taxi-lab04"><svg><use href="#git"/></svg> Repository</a><a href="https://github.com/dhamith99/nyc-taxi-lab02">dbt models <svg><use href="#out"/></svg></a><a href="https://github.com/dhamith99/nyc-taxi-lab03">Loading tests <svg><use href="#out"/></svg></a></div></div>
+</article>
+<article data-type="de">
+<div class="card-head"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 4h24v24H4zM4 11h24M4 18h12M4 24h10M12 11v17m6-7 3 3 5-7"/></svg>
+<a href="https://github.com/dhamith99/registration-pipeline" aria-label="Registration Pipeline on GitHub"><svg><use href="#git"/></svg></a></div>
+<div class="category">Data Engineering</div>
+<h3>Registration Pipeline</h3><p>Combines registration sheets, cleans phone numbers and flags duplicate sign-ups across batches.</p><ul><li>Apps Script</li><li>Google Sheets</li><li>pandas</li></ul>
+<div class="card-foot"><small>Implemented</small><button class="open" aria-label="View Registration Pipeline details" aria-haspopup="dialog" hidden>Details <svg><use href="#out"/></svg></button></div>
+<div class="story"><h4>My contribution</h4><p>I built a script that reads sheets with different layouts, groups records that share a phone number and updates the dashboard. I also wrote a Python version of the merge logic and tests for both versions.</p>
+<h4>What I found</h4><p>Two apparently different registrations can belong to one person when a third row links their numbers. The pipeline follows these links and flags name differences for review.</p><a class="shot" aria-label="Open full registration dashboard image with synthetic data" href="assets/enrol.webp"><img loading="lazy" width="1049" height="1080" src="assets/enrol.webp" alt="Registration dashboard showing synthetic student counts by agent and batch"></a>
+<div class="links"><a href="https://github.com/dhamith99/registration-pipeline"><svg><use href="#git"/></svg> Repository</a><a href="assets/enrol.webp">Demo dashboard <svg><use href="#out"/></svg></a></div></div>
+</article>
+<article data-type="de">
+<div class="card-head"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13"/><path d="M3 16h26M5 9h22M5 23h22M16 3c-9 7-9 19 0 26M16 3c9 7 9 19 0 26"/></svg>
+<a href="https://github.com/dhamith99/hadoop-spark-climate-analysis" aria-label="Climate Tweet Analysis on GitHub"><svg><use href="#git"/></svg></a></div>
+<div class="category">Data Engineering</div>
+<h3>Climate Tweet Analysis</h3><p>A comparison of three ways to count opinions and rank topics in climate change tweets.</p><ul><li>Hadoop</li><li>Spark</li><li>Python</li><li>HDFS</li></ul>
+<div class="card-foot"><small>Team coursework</small><button class="open" aria-label="View Climate Tweet Analysis details" aria-haspopup="dialog" hidden>Details <svg><use href="#out"/></svg></button></div>
+<div class="story"><h4>My contribution</h4><p>I ran Hadoop Streaming and Spark jobs, checked their output and published our team’s code and run screenshots. We used five million rows for coursework. The repository also documents a larger run.</p>
+<h4>What I found</h4><p>On the larger run, Hadoop counted 15,789,396 records and the Spark RDD counted 15,789,411. That 15-row difference makes CSV parsing worth checking before comparing performance. The DataFrame job also ranked topics by tweet count.</p>
+<div class="links"><a href="https://github.com/dhamith99/hadoop-spark-climate-analysis"><svg><use href="#git"/></svg> Repository</a><a href="https://github.com/dhamith99/hadoop-spark-climate-analysis/tree/main/screenshots">Run screenshots <svg><use href="#out"/></svg></a></div></div>
+</article>
+<article data-type="ml">
+<div class="card-head"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 4h16v8M6 4v24h10M10 10h8M10 15h4M25 24l5 5"/><circle cx="21" cy="20" r="6"/></svg>
+<a href="https://github.com/serendib-assist-team/serendib_bank_ai_assistant" aria-label="Serendib Bank AI Assistant on GitHub"><svg><use href="#git"/></svg></a></div>
+<div class="category">Machine Learning &amp; AI</div>
+<h3>Serendib Bank AI Assistant</h3><p>Searches public banking documents to help call centre staff find evidence for an answer.</p><ul><li>Python</li><li>BM25</li><li>Chroma</li><li>Streamlit</li></ul>
+<div class="card-foot"><small>Team prototype</small><button class="open" aria-label="View Serendib Bank AI Assistant details" aria-haspopup="dialog" hidden>Details <svg><use href="#out"/></svg></button></div>
+<div class="story"><h4>My contribution</h4><p>In a team of seven, I built the hybrid search component. I combined keyword and vector results with reciprocal rank fusion, then reranked the passages. I also fixed ingestion issues and added tests for filters and document processing.</p>
+<h4>What I found</h4><p>Banking tables lose meaning when a passage contains numbers without headings. I updated the pipeline to carry column headings into each table chunk so the retrieved values keep their context.</p>
+<div class="links"><a href="https://github.com/serendib-assist-team/serendib_bank_ai_assistant"><svg><use href="#git"/></svg> Repository</a><a href="https://github.com/serendib-assist-team/serendib_bank_ai_assistant/pull/33">Search contribution <svg><use href="#out"/></svg></a><a href="https://github.com/serendib-assist-team/serendib_bank_ai_assistant/pull/37">Pipeline fixes <svg><use href="#out"/></svg></a></div></div>
+</article>
+<article data-type="ml">
+<div class="card-head"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 11V4h7M21 4h7v7M4 21v7h7M21 28h7v-7M11 13h1M20 13h1M11 20q5 5 10 0"/></svg>
+<a href="https://github.com/dhamith99/find-my-friend" aria-label="Find My Friend on GitHub"><svg><use href="#git"/></svg></a></div>
+<div class="category">Machine Learning &amp; AI</div>
+<h3>Find My Friend</h3><p>A webcam prototype that recognises three friends and can label unfamiliar faces as unknown.</p><ul><li>PyTorch</li><li>MLflow</li><li>DVC</li><li>FastAPI</li></ul>
+<div class="card-foot"><small>Prototype</small><button class="open" aria-label="View Find My Friend details" aria-haspopup="dialog" hidden>Details <svg><use href="#out"/></svg></button></div>
+<div class="story"><h4>My contribution</h4><p>I compared a custom CNN, MobileNetV3-small and ResNet18. I used DVC for data versioning, Optuna for tuning and MLflow to track runs. I served the model with FastAPI and packaged the webcam app with Docker.</p>
+<h4>What I found</h4><p>ResNet18 led the comparison, but the test set contained just 29 images. Different lighting still caused mistakes in live use. These scores describe this small experiment.</p><div class="replay"><h4>Mean accuracy across three runs</h4>
+<label>ResNet18 <b>98.9%</b><meter min="0" max="100" value="98.9">98.9%</meter></label>
+<label>MobileNetV3-small <b>75.9%</b><meter min="0" max="100" value="75.9">75.9%</meter></label>
+<label>Custom CNN <b>65.5%</b><meter min="0" max="100" value="65.5">65.5%</meter></label></div>
+<div class="links"><a href="https://github.com/dhamith99/find-my-friend"><svg><use href="#git"/></svg> Repository</a><a href="https://github.com/dhamith99/find-my-friend/blob/main/reports/evaluation/comparison.md">Evaluation <svg><use href="#out"/></svg></a></div></div>
+</article>
+<article data-type="ml">
+<div class="card-head"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 6h10l-8 20M20 7q7-5 7 2 0 3-5 5 7 0 5 7-1 6-9 5"/></svg>
+<a href="https://github.com/dhamith99/handwritten-digit-classification" aria-label="Handwritten Digits on GitHub"><svg><use href="#git"/></svg></a></div>
+<div class="category">Machine Learning &amp; AI</div>
+<h3>Handwritten Digits</h3><p>A classifier for handwritten numbers with a confusion matrix to inspect mistakes.</p><ul><li>Python</li><li>scikit-learn</li><li>Matplotlib</li></ul>
+<div class="card-foot"><small>Completed study</small><button class="open" aria-label="View Handwritten Digits details" aria-haspopup="dialog" hidden>Details <svg><use href="#out"/></svg></button></div>
+<div class="story"><h4>My contribution</h4><p>I trained a five-neighbour classifier on 1,437 samples from scikit-learn’s digits dataset. I added a confusion matrix and automated checks for data shape, the split and evaluation.</p>
+<h4>What I found</h4><p>The model identified 354 of 360 test digits correctly (98.33%). I used a single stratified 80/20 split with random seed 42. The examples are 8 × 8 images, so the score tells us little about phone photos of real handwriting.</p>
+<div class="links"><a href="https://github.com/dhamith99/handwritten-digit-classification"><svg><use href="#git"/></svg> Repository</a><a href="https://github.com/dhamith99/handwritten-digit-classification/blob/main/tests/test_pipeline.py">Pipeline tests <svg><use href="#out"/></svg></a></div></div>
+</article>
+<article data-type="bi">
+<div class="card-head"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 3v25h26M9 22v-6m8 6V11m8 11V5"/></svg>
+<a href="https://github.com/dhamith99/retailnova-bi-dashboard" aria-label="RetailNova BI Dashboard on GitHub"><svg><use href="#git"/></svg></a></div>
+<div class="category">Analytics &amp; BI</div>
+<h3>RetailNova BI Dashboard</h3><p>A retail warehouse and dashboards that connect sales, stock levels and product returns.</p><ul><li>PostgreSQL</li><li>Python</li><li>Superset</li><li>Docker</li></ul>
+<div class="card-foot"><small>Case study</small><button class="open" aria-label="View RetailNova BI Dashboard details" aria-haspopup="dialog" hidden>Details <svg><use href="#out"/></svg></button></div>
+<div class="story"><h4>My contribution</h4><p>I built a PostgreSQL star schema, loaded CSV files with Python and wrote SQL for Superset dashboards. I added a dashboard export and screenshots so others can inspect the work without the raw files.</p>
+<h4>What I found</h4><p>The project documents roughly 1.7 million rows for a fictional retailer. Breaking down returns by sales channel revealed a higher return rate online than in stores. The dashboard lets a reader investigate that difference.</p><a class="shot" aria-label="Open full RetailNova executive dashboard image" href="assets/retail.webp"><img loading="lazy" width="1350" height="759" src="assets/retail.webp" alt="RetailNova executive dashboard with revenue trends and inventory turnover"></a>
+<div class="links"><a href="https://github.com/dhamith99/retailnova-bi-dashboard"><svg><use href="#git"/></svg> Repository</a><a href="https://github.com/dhamith99/retailnova-bi-dashboard/tree/main/screenshots">Dashboard gallery <svg><use href="#out"/></svg></a></div></div>
+</article></div></section>
+<section id="skills" class="wrap section split">
+<div><div class="kicker">03 / Toolkit</div><h2>Technical skills<span>.</span></h2></div>
+<dl class="stack">
+<div><dt>Programming</dt><dd>Python, SQL, R, JavaScript</dd></div>
+<div><dt>Data Engineering</dt><dd>Airflow, dbt, Spark, Hadoop, pandas, Apps Script</dd></div>
+<div><dt>Databases</dt><dd>PostgreSQL, Neo4j, Chroma</dd></div>
+<div><dt>Machine Learning</dt><dd>scikit-learn, PyTorch, OpenCV, MLflow, Optuna, DVC</dd></div>
+<div><dt>Artificial Intelligence</dt><dd>BM25, vector search, reranking, retrieval-augmented generation</dd></div>
+<div><dt>Analytics &amp; BI</dt><dd>Apache Superset, Streamlit, Matplotlib, Google Sheets</dd></div>
+<div><dt>Development</dt><dd>Docker, Git, GitHub Actions, FastAPI, Linux</dd></div>
+</dl></section>
+<section id="education" class="wrap section split">
+<div><div class="kicker">04 / Studies</div><h2>Education<span>.</span></h2></div>
+<div class="study"><div class="available"><span></span>Currently studying</div><h3>Higher National Diploma in Data Science</h3>
+<p>National Institute of Business Management (NIBM), Sri Lanka</p>
+<p>Coursework includes data engineering, big data analytics, machine learning, time series analysis and generative AI for information access.</p></div></section>
+<section id="contact" class="wrap section">
+<div class="kicker">05 / Contact</div><h2>Get in touch<span>.</span></h2>
+<p>I’m looking for a Data Engineering internship. Have an opportunity or a question about my work?</p>
+<div class="actions"><a class="btn" href="mailto:mdhamith@gmail.com">mdhamith@gmail.com <svg><use href="#out"/></svg></a>
+<a href="https://github.com/dhamith99">GitHub <svg><use href="#out"/></svg></a>
+<a href="https://www.linkedin.com/in/d-m-dhamith-gunawardhana-252959241/">LinkedIn <svg><use href="#out"/></svg></a></div>
+</section></main>
+<footer class="wrap">© 2026 D M Dhamith Gunawardhana<a href="#top">Back to top <svg><use href="#down"/></svg></a></footer>
+<dialog aria-label="Project details"><div class="inside"><button class="close" aria-label="Close project" autofocus><svg viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></svg></button><div class="detail"></div></div></dialog>
+</body></html>
