@@ -46,10 +46,16 @@
 <button id="pause" aria-label="Pause animation"><svg viewBox="0 0 24 24"><path d="M8 6v12M16 6v12"/></svg></button>
 </div>
 </section>
-<section id="about" class="split wrap section">
-<div><div class="kicker">01 / Profile</div><h2>About me<span>.</span></h2></div>
-<div class="bio"><p>I’m pursuing a Higher National Diploma in Data Science at NIBM in Sri Lanka. I’m looking for a Data Engineering internship where I can work on reliable pipelines and data quality.</p>
-<p>Alongside my studies, I work as a Marketing Team Leader at Malith Kodagoda English Academy. Seeing the same student appear in several registration sheets led me to build a tool that turns those entries into one clean list per batch.</p></div>
+<section id="about" class="split wrap section" aria-labelledby="profile-title">
+  <div class="portrait">
+    <img src="assets/dhamith.webp" width="1254" height="1254" alt="D M Dhamith Gunawardhana" decoding="async">
+  </div>
+  <div class="bio">
+    <div class="kicker">01 / Profile</div>
+    <h2 id="profile-title">About me<span>.</span></h2>
+    <p>I completed my Advanced Diploma in Data Science at NIBM and I’m now pursuing my Higher National Diploma there. I’m looking for a Data Engineering internship where I can work on reliable pipelines and data quality.</p>
+    <p>Alongside my studies, I work as a Marketing Team Leader at Malith Kodagoda English Academy. Seeing the same student appear in several registration sheets led me to build a tool that turns those entries into one clean list per batch.</p>
+  </div>
 </section>
 <section class="wrap section" id="projects">
 <div class="kicker">02 / Projects</div><h2>Selected work<span>.</span></h2>
@@ -144,11 +150,35 @@
 <div><dt>Analytics &amp; BI</dt><dd>Apache Superset, Streamlit, Matplotlib, Google Sheets</dd></div>
 <div><dt>Development</dt><dd>Docker, Git, GitHub Actions, FastAPI, Linux</dd></div>
 </dl></section>
-<section id="education" class="wrap section split">
-<div><div class="kicker">04 / Studies</div><h2>Education<span>.</span></h2></div>
-<div class="study"><div class="available"><span></span>Currently studying</div><h3>Higher National Diploma in Data Science</h3>
-<p>National Institute of Business Management (NIBM), Sri Lanka</p>
-<p>Coursework includes data engineering, big data analytics, machine learning, time series analysis and generative AI for information access.</p></div></section>
+<section id="education" class="wrap section split" aria-labelledby="education-title">
+  <div>
+    <div class="kicker">04 / Qualifications</div>
+    <h2 id="education-title">Education<span>.</span></h2>
+  </div>
+  <ol class="study" role="list">
+    <li>
+      <div class="qualification-status">In progress</div>
+      <h3>Higher National Diploma in Data Science</h3>
+      <p>National Institute of Business Management (NIBM), Sri Lanka</p>
+      <p class="coursework">Coursework includes data engineering, big data analytics, machine learning, time series analysis and generative AI for information access.</p>
+    </li>
+    <li>
+      <div class="qualification-status">Completed</div>
+      <h3>Advanced Diploma in Data Science</h3>
+      <p>National Institute of Business Management (NIBM), Sri Lanka</p>
+    </li>
+    <li>
+      <div class="qualification-status">Completed · <time datetime="2019-01">January 2019</time></div>
+      <h3>Diploma in Information Technology – International (DIT)</h3>
+      <p>ESOFT Metro Campus · Pearson Assured</p>
+    </li>
+    <li>
+      <div class="qualification-status">Completed · <time datetime="2019-01">January 2019</time></div>
+      <h3>Diploma in English (DIE)</h3>
+      <p>ESOFT Metro Campus · Pearson Assured</p>
+    </li>
+  </ol>
+</section>
 <section id="contact" class="wrap section">
 <div class="kicker">05 / Contact</div><h2>Get in touch<span>.</span></h2>
 <p>I’m looking for a Data Engineering internship. Have an opportunity or a question about my work?</p>
