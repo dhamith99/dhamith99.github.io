@@ -102,9 +102,9 @@
 <div class="category">Machine Learning &amp; AI</div>
 <h3>Serendib Bank AI Assistant</h3><p>Searches public banking documents to help call centre staff find evidence for an answer.</p><ul><li>Python</li><li>BM25</li><li>Vector search</li><li>Streamlit</li></ul>
 <div class="card-foot"><small>Team prototype</small><button class="open" aria-label="View Serendib Bank AI Assistant details" aria-haspopup="dialog" hidden>Details <svg><use href="#out"/></svg></button></div>
-<div class="story"><h4>My contribution</h4><p>In a team of seven, I built the hybrid search component. I combined keyword and vector results with reciprocal rank fusion, then reranked the passages. I also fixed ingestion issues and added tests for filters and document processing.</p>
+<div class="story"><h4>My contribution</h4><p>In a team of seven, I built hybrid search by combining keyword and vector results with reciprocal rank fusion, then reranking the passages. I also fixed document ingestion issues and added tests.</p><p>I configured the LLM to return structured JSON through the Groq API. When a response failed the format check, I added a single retry for that specific error.</p>
 <h4>What I found</h4><p>Banking tables lose meaning when a passage contains numbers without headings. I updated the pipeline to carry column headings into each table chunk so the retrieved values keep their context.</p>
-<div class="links"><a href="https://github.com/serendib-assist-team/serendib_bank_ai_assistant"><svg><use href="#git"/></svg> Repository</a><a href="https://github.com/serendib-assist-team/serendib_bank_ai_assistant/pull/33">Search contribution <svg><use href="#out"/></svg></a><a href="https://github.com/serendib-assist-team/serendib_bank_ai_assistant/pull/37">Pipeline fixes <svg><use href="#out"/></svg></a></div></div>
+<div class="links"><a href="https://github.com/serendib-assist-team/serendib_bank_ai_assistant"><svg><use href="#git"/></svg> Repository</a><a href="https://github.com/serendib-assist-team/serendib_bank_ai_assistant/pull/33">Search contribution <svg><use href="#out"/></svg></a><a href="https://github.com/serendib-assist-team/serendib_bank_ai_assistant/pull/37">Pipeline fixes <svg><use href="#out"/></svg></a><a href="https://github.com/serendib-assist-team/serendib_bank_ai_assistant/pull/45">LLM error handling <svg><use href="#out"/></svg></a></div></div>
 </article>
 <article data-type="ml">
 <div class="card-head"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 11V4h7M21 4h7v7M4 21v7h7M21 28h7v-7M11 13h1M20 13h1M11 20q5 5 10 0"/></svg>
@@ -148,7 +148,8 @@
 <div><dt>Data Warehousing</dt><dd>Snowflake, BigQuery, star schema design</dd></div>
 <div><dt>Cloud Platforms</dt><dd>AWS, Cloudflare<br>Basic familiarity with Google Cloud (GCP) and Microsoft Azure</dd></div>
 <div><dt>Machine Learning</dt><dd>scikit-learn, PyTorch, OpenCV, MLflow, Optuna, DVC</dd></div>
-<div><dt>Artificial Intelligence</dt><dd>BM25, vector search, reranking, retrieval-augmented generation</dd></div>
+<div><dt>AI &amp; Search</dt><dd>Retrieval-augmented generation (RAG), BM25, vector search, reranking</dd></div>
+<div><dt>AI-Assisted Workflows</dt><dd>I use large language models (LLMs) to draft code, troubleshoot errors and write documentation.</dd></div>
 <div><dt>Analytics &amp; BI</dt><dd>Apache Superset, Streamlit, Matplotlib, Google Sheets</dd></div>
 <div><dt>Development</dt><dd>Docker, Git, GitHub Actions, FastAPI, Linux</dd></div>
 </dl></section>
