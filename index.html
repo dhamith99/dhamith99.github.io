@@ -32,7 +32,7 @@
 <div class="intro">
 <div class="available"><span></span>Open to Data Engineering internships</div>
 <h1 id="title">Engineering Data.<br> <em>Building Intelligence.</em></h1>
-<p>I’m <strong>D M Dhamith Gunawardhana</strong>, a Data Science student at NIBM, Sri Lanka. I build data pipelines and explore machine learning and AI through hands-on projects.</p>
+<p>I’m <strong>D M Dhamith Gunawardhana</strong>, a Data Science student at NIBM, Sri Lanka. I build pipelines that clean and validate data for dashboards. My projects also explore machine learning and AI.</p>
 <div class="actions"><a class="btn" href="#projects">View projects <svg><use href="#down"/></svg></a>
 <a class="social" aria-label="GitHub profile" href="https://github.com/dhamith99"><svg><use href="#git"/></svg></a>
 <a class="social" aria-label="LinkedIn profile" href="https://www.linkedin.com/in/d-m-dhamith-gunawardhana-252959241/"><svg><use href="#in"/></svg></a></div>
@@ -53,7 +53,7 @@
   <div class="bio">
     <div class="kicker">01 / Profile</div>
     <h2 id="profile-title">About me<span>.</span></h2>
-    <p>I completed my Advanced Diploma in Data Science at NIBM and I’m now pursuing my Higher National Diploma there. I’m looking for a Data Engineering internship where I can work on reliable pipelines and data quality.</p>
+    <p>I’m pursuing a Higher National Diploma in Data Science at NIBM, where I completed my Advanced Diploma. I’m especially interested in how pipelines handle duplicate records, corrections and failed imports.</p>
     <p>Alongside my studies, I work as a Marketing Team Leader at Malith Kodagoda English Academy. Seeing the same student appear in several registration sheets led me to build a tool that turns those entries into one clean list per batch.</p>
   </div>
 </section>
@@ -82,7 +82,7 @@
 <div class="category">Data Engineering</div>
 <h3>Registration Pipeline</h3><p>Combines registration sheets, cleans phone numbers and flags duplicate sign-ups across batches.</p><ul><li>Apps Script</li><li>Google Sheets</li><li>pandas</li></ul>
 <div class="card-foot"><small>Implemented</small><button class="open" aria-label="View Registration Pipeline details" aria-haspopup="dialog" hidden>Details <svg><use href="#out"/></svg></button></div>
-<div class="story"><h4>My contribution</h4><p>I built a script that reads sheets with different layouts, groups records that share a phone number and updates the dashboard. I also wrote a Python version of the merge logic and tests for both versions.</p>
+<div class="story"><h4>My contribution</h4><p>I defined how to match registrations across different sheet layouts using shared phone numbers. I used Google Sheets and Apps Script to update the dashboard and tested the matching rules in both Apps Script and Python.</p>
 <h4>What I found</h4><p>Two apparently different registrations can belong to one person when a third row links their numbers. The pipeline follows these links and flags name differences for review.</p><a class="shot" aria-label="Open full registration dashboard image with synthetic data" href="assets/enrol.webp"><img loading="lazy" width="1049" height="1080" src="assets/enrol.webp" alt="Registration dashboard showing synthetic student counts by agent and batch"></a>
 <div class="links"><a href="https://github.com/dhamith99/registration-pipeline"><svg><use href="#git"/></svg> Repository</a><a href="assets/enrol.webp">Demo dashboard <svg><use href="#out"/></svg></a></div></div>
 </article>
@@ -90,7 +90,7 @@
 <div class="card-head"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13"/><path d="M3 16h26M5 9h22M5 23h22M16 3c-9 7-9 19 0 26M16 3c9 7 9 19 0 26"/></svg>
 <a href="https://github.com/dhamith99/hadoop-spark-climate-analysis" aria-label="Climate Tweet Analysis on GitHub"><svg><use href="#git"/></svg></a></div>
 <div class="category">Data Engineering</div>
-<h3>Climate Tweet Analysis</h3><p>A comparison of three ways to count opinions and rank topics in climate change tweets.</p><ul><li>Hadoop</li><li>Spark</li><li>Python</li><li>HDFS</li></ul>
+<h3>Climate Tweet Analysis</h3><p>Uses Hadoop and Spark to count tweets by stance on climate change and rank topics by volume.</p><ul><li>Hadoop</li><li>Spark</li><li>Python</li><li>HDFS</li></ul>
 <div class="card-foot"><small>Team coursework</small><button class="open" aria-label="View Climate Tweet Analysis details" aria-haspopup="dialog" hidden>Details <svg><use href="#out"/></svg></button></div>
 <div class="story"><h4>My contribution</h4><p>I ran Hadoop Streaming and Spark jobs, checked their output and published our team’s code and run screenshots. We used five million rows for coursework. The repository also documents a larger run.</p>
 <h4>What I found</h4><p>On the larger run, Hadoop counted 15,789,396 records and the Spark RDD counted 15,789,411. That 15-row difference makes CSV parsing worth checking before comparing performance. The DataFrame job also ranked topics by tweet count.</p>
@@ -100,7 +100,7 @@
 <div class="card-head"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 4h16v8M6 4v24h10M10 10h8M10 15h4M25 24l5 5"/><circle cx="21" cy="20" r="6"/></svg>
 <a href="https://github.com/serendib-assist-team/serendib_bank_ai_assistant" aria-label="Serendib Bank AI Assistant on GitHub"><svg><use href="#git"/></svg></a></div>
 <div class="category">Machine Learning &amp; AI</div>
-<h3>Serendib Bank AI Assistant</h3><p>Searches public banking documents to help call centre staff find evidence for an answer.</p><ul><li>Python</li><li>BM25</li><li>Chroma</li><li>Streamlit</li></ul>
+<h3>Serendib Bank AI Assistant</h3><p>Searches public banking documents to help call centre staff find evidence for an answer.</p><ul><li>Python</li><li>BM25</li><li>Vector search</li><li>Streamlit</li></ul>
 <div class="card-foot"><small>Team prototype</small><button class="open" aria-label="View Serendib Bank AI Assistant details" aria-haspopup="dialog" hidden>Details <svg><use href="#out"/></svg></button></div>
 <div class="story"><h4>My contribution</h4><p>In a team of seven, I built the hybrid search component. I combined keyword and vector results with reciprocal rank fusion, then reranked the passages. I also fixed ingestion issues and added tests for filters and document processing.</p>
 <h4>What I found</h4><p>Banking tables lose meaning when a passage contains numbers without headings. I updated the pipeline to carry column headings into each table chunk so the retrieved values keep their context.</p>
@@ -139,12 +139,14 @@
 <h4>What I found</h4><p>The project documents roughly 1.7 million rows for a fictional retailer. Breaking down returns by sales channel revealed a higher return rate online than in stores. The dashboard lets a reader investigate that difference.</p><a class="shot" aria-label="Open full RetailNova executive dashboard image" href="assets/retail.webp"><img loading="lazy" width="1350" height="759" src="assets/retail.webp" alt="RetailNova executive dashboard with revenue trends and inventory turnover"></a>
 <div class="links"><a href="https://github.com/dhamith99/retailnova-bi-dashboard"><svg><use href="#git"/></svg> Repository</a><a href="https://github.com/dhamith99/retailnova-bi-dashboard/tree/main/screenshots">Dashboard gallery <svg><use href="#out"/></svg></a></div></div>
 </article></div></section>
-<section id="skills" class="wrap section split">
-<div><div class="kicker">03 / Toolkit</div><h2>Technical skills<span>.</span></h2></div>
+<section id="skills" class="wrap section split" aria-labelledby="skills-title">
+<div><div class="kicker">03 / Toolkit</div><h2 id="skills-title">Technical skills<span>.</span></h2></div>
 <dl class="stack">
-<div><dt>Programming</dt><dd>Python, SQL, R, JavaScript</dd></div>
-<div><dt>Data Engineering</dt><dd>Airflow, dbt, Spark, Hadoop, pandas, Apps Script</dd></div>
-<div><dt>Databases</dt><dd>PostgreSQL, Neo4j, Chroma</dd></div>
+<div><dt>Programming</dt><dd>Python, SQL, R</dd></div>
+<div><dt>Data Engineering</dt><dd>Apache Airflow, dbt, Apache Spark, Hadoop, pandas</dd></div>
+<div><dt>Databases</dt><dd>PostgreSQL, Neo4j</dd></div>
+<div><dt>Data Warehousing</dt><dd>Snowflake, BigQuery, star schema design</dd></div>
+<div><dt>Cloud Platforms</dt><dd>AWS, Cloudflare<br>Basic familiarity with Google Cloud (GCP) and Microsoft Azure</dd></div>
 <div><dt>Machine Learning</dt><dd>scikit-learn, PyTorch, OpenCV, MLflow, Optuna, DVC</dd></div>
 <div><dt>Artificial Intelligence</dt><dd>BM25, vector search, reranking, retrieval-augmented generation</dd></div>
 <div><dt>Analytics &amp; BI</dt><dd>Apache Superset, Streamlit, Matplotlib, Google Sheets</dd></div>
